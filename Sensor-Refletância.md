@@ -32,7 +32,7 @@ Para mais informações sobre esse sensor acessar: [link1](https://totalarduino.
 
 Atualmente o laboratório de robótica possui dois tipos diferentes de sensores tcrt5000 um já montado em uma placa de circuito impresso assim como também somente os LEDs emissor e receptor infravermelho. Na figura abaixo é possível observar como duas placas com os sensores tcrt5000 são conectadas ao Arduino UNO. O sensor deve ter o seu pino analógico A0 conectado no Arduino nas portas A0 e A1 como pode ser visto na figura abaixo. Além disso, o sensor tem o pino GND conectado no pino GND do Arduino e o Vcc conectado ao pino 5V do Arduino.
 
-![TCRT5000](https://github.com/lennedy/robo_hardware_doc/blob/master/TCRT5000_unopng.png)
+![TCRT5000](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/TCRT5000_uno.png)
 
 ### Exemplo de Utilização ###
 
